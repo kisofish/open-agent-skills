@@ -17,6 +17,7 @@ instructions.
 | [safe-record-inspection](skills/safe-record-inspection/SKILL.md) | Inspect application, order, or message record lists in a browser without deleting records or sending a greeting by misclick. |
 | [exact-template-completion](skills/exact-template-completion/SKILL.md) | Fill a user-supplied field template in its exact labels and order, keep sensitive values exactly as stated, and state sight limits plainly. |
 | [cross-border-sourcing-rfq](skills/cross-border-sourcing-rfq/SKILL.md) | Run a cross-border B2B sourcing request: seller verification, quantity credibility, export-control screening, a seller-language RFQ, verified sending, and a scheduled reply comparison. |
+| [ok-limit-up](skills/ok-limit-up/SKILL.md) | A-share limit-up relay ("1进2") quant workbench: strict no-lookahead backtest and daily signal scripts with three parameter presets, strategy rules, backtest results, and a data contract. Research tool only, not investment advice. |
 
 ## Using a skill
 
